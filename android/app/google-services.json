@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "831605253070",
+    "project_id": "ahmadbakor-e26a2",
+    "storage_bucket": "ahmadbakor-e26a2.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:831605253070:android:d895cab32dfa7ebdfd819f",
+        "android_client_info": {
+          "package_name": "com.example.ecommercecourse"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA3ZeZPNCJr71JJ66t2iM7gVmiE8IvS2LI"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
